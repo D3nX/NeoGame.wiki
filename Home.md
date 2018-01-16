@@ -1,3 +1,3 @@
-### Welcome to the NeoGame wiki!
+# Welcome to the NeoGame wiki!
 
 Appear soon !
