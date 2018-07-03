@@ -5,7 +5,7 @@ So, let's get started. Once you've installed everything, copy in a folder of you
 Then, create, in the same folder a file that we gonna to call, hum... Let say ```main.rb``` !<br />
 Finally, open the file ```main.rb``` using your favorite text editor. We can finally start coding !<br />
 <br />
-First, we need to import Neogame, else we could'nt make our games with :<br />
+First, we need to import Neogame, else we couldn't make our games with :<br />
 
 ```ruby
 require_relative 'neogame_x_x'
