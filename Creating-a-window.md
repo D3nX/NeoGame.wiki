@@ -33,7 +33,6 @@ class Game < Neogame::Window
   def draw
 
   end
-
 end
 ```
 <br />
@@ -42,7 +41,7 @@ So what do we done exactly ? First we extended from the Neogame::Window class, w
 And finally use that line to run the game :<br />
 
 ```ruby
-Game.new.start
+Game.new.run
 ```
 
 That's it ! You make your very first progam with Neogame, now let's go to the next : Drawing sprites !
